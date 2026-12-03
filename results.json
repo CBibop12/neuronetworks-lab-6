@@ -1,0 +1,997 @@
+{
+ "example1": {
+  "W": [
+   [
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    -2,
+    0,
+    -2,
+    -2,
+    2,
+    -2
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    -2,
+    0,
+    0,
+    0,
+    2,
+    2,
+    -2,
+    2
+   ],
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    -2,
+    2
+   ],
+   [
+    0,
+    -2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    -2,
+    2
+   ],
+   [
+    0,
+    2,
+    0,
+    -2,
+    0,
+    -2,
+    -2,
+    0,
+    -2
+   ],
+   [
+    0,
+    -2,
+    0,
+    2,
+    0,
+    2,
+    2,
+    -2,
+    0
+   ]
+  ],
+  "theta_4_12": 4.0
+ },
+ "letters": {
+  "name_letters": [
+   "О",
+   "Л",
+   "Е",
+   "К",
+   "С",
+   "А",
+   "Н",
+   "Д",
+   "Р"
+  ],
+  "black_pixels": {
+   "О": 32,
+   "Л": 33,
+   "Е": 30,
+   "К": 32,
+   "С": 26,
+   "А": 34,
+   "Н": 40,
+   "Д": 37,
+   "Р": 28
+  },
+  "hamming": [
+   [
+    0,
+    23,
+    26,
+    36,
+    14,
+    26,
+    32,
+    35,
+    26
+   ],
+   [
+    23,
+    0,
+    27,
+    27,
+    25,
+    25,
+    31,
+    20,
+    23
+   ],
+   [
+    26,
+    27,
+    0,
+    22,
+    16,
+    36,
+    26,
+    31,
+    10
+   ],
+   [
+    36,
+    27,
+    22,
+    0,
+    30,
+    30,
+    20,
+    29,
+    18
+   ],
+   [
+    14,
+    25,
+    16,
+    30,
+    0,
+    32,
+    34,
+    29,
+    24
+   ],
+   [
+    26,
+    25,
+    36,
+    30,
+    32,
+    0,
+    30,
+    27,
+    30
+   ],
+   [
+    32,
+    31,
+    26,
+    20,
+    34,
+    30,
+    0,
+    39,
+    24
+   ],
+   [
+    35,
+    20,
+    31,
+    29,
+    29,
+    27,
+    39,
+    0,
+    27
+   ],
+   [
+    26,
+    23,
+    10,
+    18,
+    24,
+    30,
+    24,
+    27,
+    0
+   ]
+  ],
+  "chosen": [
+   "О",
+   "Н",
+   "Д"
+  ],
+  "chosen_dmin": 32,
+  "top5": [
+   [
+    "ОНД",
+    32
+   ],
+   [
+    "КСА",
+    30
+   ],
+   [
+    "САН",
+    30
+   ],
+   [
+    "ОКД",
+    29
+   ],
+   [
+    "КСД",
+    29
+   ]
+  ],
+  "bad_trio": [
+   "Е",
+   "Р",
+   "С"
+  ],
+  "bad_dmin": 10
+ },
+ "training": {
+  "theta_4_12": 1036.0,
+  "stability": {
+   "О": {
+    "min_margin": 31.0,
+    "energy": -5948.0,
+    "sync": "correct",
+    "async": "correct",
+    "inverse_input": "inverse"
+   },
+   "Н": {
+    "min_margin": 39.0,
+    "energy": -5740.0,
+    "sync": "correct",
+    "async": "correct",
+    "inverse_input": "inverse"
+   },
+   "Д": {
+    "min_margin": 45.0,
+    "energy": -5542.0,
+    "sync": "correct",
+    "async": "correct",
+    "inverse_input": "inverse"
+   }
+  },
+  "weight_values": {
+   "-3": 1144,
+   "-1": 3552,
+   "1": 3278,
+   "3": 1926
+  }
+ },
+ "noise_sync": {
+  "0": {
+   "correct": 1.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.0,
+   "cycle": 0.0,
+   "mixture": 0.0,
+   "mean_iters": 1.0
+  },
+  "5": {
+   "correct": 1.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.0,
+   "cycle": 0.0,
+   "mixture": 0.0,
+   "mean_iters": 2.0
+  },
+  "10": {
+   "correct": 1.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.0,
+   "cycle": 0.0,
+   "mixture": 0.0,
+   "mean_iters": 2.0
+  },
+  "15": {
+   "correct": 0.99,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.01,
+   "cycle": 0.0,
+   "mixture": 0.01,
+   "mean_iters": 2.006666666666667
+  },
+  "20": {
+   "correct": 0.97,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.03,
+   "cycle": 0.0,
+   "mixture": 0.03,
+   "mean_iters": 2.0233333333333334
+  },
+  "25": {
+   "correct": 0.9216666666666666,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.07833333333333334,
+   "cycle": 0.0,
+   "mixture": 0.07833333333333334,
+   "mean_iters": 2.0433333333333334
+  },
+  "30": {
+   "correct": 0.8316666666666667,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.16833333333333333,
+   "cycle": 0.0,
+   "mixture": 0.16833333333333333,
+   "mean_iters": 2.1033333333333335
+  },
+  "35": {
+   "correct": 0.7466666666666667,
+   "wrong": 0.0033333333333333335,
+   "inverse": 0.0,
+   "spurious": 0.25,
+   "cycle": 0.0,
+   "mixture": 0.25,
+   "mean_iters": 2.115
+  },
+  "40": {
+   "correct": 0.5916666666666667,
+   "wrong": 0.041666666666666664,
+   "inverse": 0.013333333333333334,
+   "spurious": 0.35333333333333333,
+   "cycle": 0.0,
+   "mixture": 0.35333333333333333,
+   "mean_iters": 2.305
+  },
+  "45": {
+   "correct": 0.3616666666666667,
+   "wrong": 0.175,
+   "inverse": 0.135,
+   "spurious": 0.3283333333333333,
+   "cycle": 0.0,
+   "mixture": 0.3283333333333333,
+   "mean_iters": 2.5433333333333334
+  },
+  "50": {
+   "correct": 0.028333333333333332,
+   "wrong": 0.355,
+   "inverse": 0.395,
+   "spurious": 0.195,
+   "cycle": 0.02666666666666667,
+   "mixture": 0.195,
+   "mean_iters": 2.473333333333333
+  }
+ },
+ "noise_async": {
+  "0": {
+   "correct": 1.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.0,
+   "cycle": 0.0,
+   "mixture": 0.0,
+   "mean_iters": 1.0
+  },
+  "5": {
+   "correct": 1.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.0,
+   "cycle": 0.0,
+   "mixture": 0.0,
+   "mean_iters": 2.0
+  },
+  "10": {
+   "correct": 1.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.0,
+   "cycle": 0.0,
+   "mixture": 0.0,
+   "mean_iters": 2.0
+  },
+  "15": {
+   "correct": 0.9916666666666667,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.008333333333333333,
+   "cycle": 0.0,
+   "mixture": 0.008333333333333333,
+   "mean_iters": 2.0016666666666665
+  },
+  "20": {
+   "correct": 0.97,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.03,
+   "cycle": 0.0,
+   "mixture": 0.03,
+   "mean_iters": 2.0033333333333334
+  },
+  "25": {
+   "correct": 0.935,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.065,
+   "cycle": 0.0,
+   "mixture": 0.065,
+   "mean_iters": 2.0183333333333335
+  },
+  "30": {
+   "correct": 0.845,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 0.155,
+   "cycle": 0.0,
+   "mixture": 0.155,
+   "mean_iters": 2.0233333333333334
+  },
+  "35": {
+   "correct": 0.7233333333333334,
+   "wrong": 0.005,
+   "inverse": 0.0,
+   "spurious": 0.27166666666666667,
+   "cycle": 0.0,
+   "mixture": 0.27166666666666667,
+   "mean_iters": 2.0316666666666667
+  },
+  "40": {
+   "correct": 0.63,
+   "wrong": 0.06166666666666667,
+   "inverse": 0.006666666666666667,
+   "spurious": 0.3016666666666667,
+   "cycle": 0.0,
+   "mixture": 0.3016666666666667,
+   "mean_iters": 2.1216666666666666
+  },
+  "45": {
+   "correct": 0.36833333333333335,
+   "wrong": 0.22333333333333333,
+   "inverse": 0.13,
+   "spurious": 0.2783333333333333,
+   "cycle": 0.0,
+   "mixture": 0.2783333333333333,
+   "mean_iters": 2.236666666666667
+  },
+  "50": {
+   "correct": 0.013333333333333334,
+   "wrong": 0.3883333333333333,
+   "inverse": 0.4483333333333333,
+   "spurious": 0.15,
+   "cycle": 0.0,
+   "mixture": 0.15,
+   "mean_iters": 2.1483333333333334
+  }
+ },
+ "noise_per_letter": {
+  "О": {
+   "0": 1.0,
+   "5": 1.0,
+   "10": 0.995,
+   "15": 0.955,
+   "20": 0.945,
+   "25": 0.86,
+   "30": 0.83,
+   "35": 0.75,
+   "40": 0.605,
+   "45": 0.31,
+   "50": 0.005
+  },
+  "Н": {
+   "0": 1.0,
+   "5": 1.0,
+   "10": 0.995,
+   "15": 0.99,
+   "20": 0.995,
+   "25": 0.91,
+   "30": 0.84,
+   "35": 0.785,
+   "40": 0.665,
+   "45": 0.375,
+   "50": 0.01
+  },
+  "Д": {
+   "0": 1.0,
+   "5": 1.0,
+   "10": 1.0,
+   "15": 0.99,
+   "20": 0.99,
+   "25": 0.945,
+   "30": 0.87,
+   "35": 0.84,
+   "40": 0.705,
+   "45": 0.435,
+   "50": 0.025
+  }
+ },
+ "sync_evolution": {
+  "letter": "Н",
+  "steps": 3,
+  "energy": [
+   -670.0,
+   -4508.0,
+   -5740.0,
+   -5740.0
+  ],
+  "dist": [
+   35,
+   14,
+   0,
+   0
+  ]
+ },
+ "energy": [
+  {
+   "letter": "О",
+   "E0": -700.0,
+   "Eend": -5948.0,
+   "monotone": true,
+   "result": "correct"
+  },
+  {
+   "letter": "Н",
+   "E0": -852.0,
+   "Eend": -5740.0,
+   "monotone": true,
+   "result": "correct"
+  },
+  {
+   "letter": "Д",
+   "E0": -910.0,
+   "Eend": -5542.0,
+   "monotone": true,
+   "result": "correct"
+  }
+ ],
+ "mixture": {
+  "stable": true,
+  "dist_to_etalons": [
+   14,
+   18,
+   21
+  ]
+ },
+ "distortions": [
+  {
+   "distortion": "стерто нижні 3 рядки",
+   "letter": "О",
+   "input_dist": 8,
+   "result": "correct",
+   "recalled": "О",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто нижні 3 рядки",
+   "letter": "Н",
+   "input_dist": 8,
+   "result": "correct",
+   "recalled": "Н",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто нижні 3 рядки",
+   "letter": "Д",
+   "input_dist": 13,
+   "result": "correct",
+   "recalled": "Д",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто нижні 5 рядків",
+   "letter": "О",
+   "input_dist": 16,
+   "result": "correct",
+   "recalled": "О",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто нижні 5 рядків",
+   "letter": "Н",
+   "input_dist": 20,
+   "result": "correct",
+   "recalled": "Н",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто нижні 5 рядків",
+   "letter": "Д",
+   "input_dist": 21,
+   "result": "correct",
+   "recalled": "Д",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто праву половину",
+   "letter": "О",
+   "input_dist": 16,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто праву половину",
+   "letter": "Н",
+   "input_dist": 20,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "стерто праву половину",
+   "letter": "Д",
+   "input_dist": 18,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вправо",
+   "letter": "О",
+   "input_dist": 28,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вправо",
+   "letter": "Н",
+   "input_dist": 28,
+   "result": "correct",
+   "recalled": "Н",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вправо",
+   "letter": "Д",
+   "input_dist": 28,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вниз",
+   "letter": "О",
+   "input_dist": 24,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вниз",
+   "letter": "Н",
+   "input_dist": 16,
+   "result": "correct",
+   "recalled": "Н",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вниз",
+   "letter": "Д",
+   "input_dist": 22,
+   "result": "correct",
+   "recalled": "Д",
+   "mixture": false,
+   "ok": true,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вправо і вниз",
+   "letter": "О",
+   "input_dist": 36,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вправо і вниз",
+   "letter": "Н",
+   "input_dist": 38,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "зсув на 1 вправо і вниз",
+   "letter": "Д",
+   "input_dist": 42,
+   "result": "spurious",
+   "recalled": null,
+   "mixture": true,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "інверсія (негатив)",
+   "letter": "О",
+   "input_dist": 100,
+   "result": "inverse",
+   "recalled": "О",
+   "mixture": false,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "інверсія (негатив)",
+   "letter": "Н",
+   "input_dist": 100,
+   "result": "inverse",
+   "recalled": "Н",
+   "mixture": false,
+   "ok": false,
+   "status": "stable"
+  },
+  {
+   "distortion": "інверсія (негатив)",
+   "letter": "Д",
+   "input_dist": 100,
+   "result": "inverse",
+   "recalled": "Д",
+   "mixture": false,
+   "ok": false,
+   "status": "stable"
+  }
+ ],
+ "thresholds": {
+  "0": {
+   "stable_etalons": 3,
+   "correct": 0.97,
+   "spurious": 0.03
+  },
+  "2": {
+   "stable_etalons": 3,
+   "correct": 0.9666666666666667,
+   "spurious": 0.03333333333333333
+  },
+  "5": {
+   "stable_etalons": 3,
+   "correct": 0.9466666666666667,
+   "spurious": 0.05333333333333334
+  },
+  "10": {
+   "stable_etalons": 3,
+   "correct": 0.95,
+   "spurious": 0.05
+  },
+  "-2": {
+   "stable_etalons": 3,
+   "correct": 0.9666666666666667,
+   "spurious": 0.03333333333333333
+  },
+  "-5": {
+   "stable_etalons": 3,
+   "correct": 0.94,
+   "spurious": 0.06
+  },
+  "-10": {
+   "stable_etalons": 3,
+   "correct": 0.87,
+   "spurious": 0.13
+  },
+  "1036": {
+   "stable_etalons": 0,
+   "correct": 0.0,
+   "spurious": 1.0
+  },
+  "-1036": {
+   "stable_etalons": 0,
+   "correct": 0.0,
+   "spurious": 1.0
+  }
+ },
+ "bad_trio_async": {
+  "0": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.0
+  },
+  "5": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.0
+  },
+  "10": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.0
+  },
+  "15": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.0083333333333333
+  },
+  "20": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.03
+  },
+  "25": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.0516666666666667
+  },
+  "30": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.095
+  },
+  "35": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.0933333333333333
+  },
+  "40": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.1783333333333332
+  },
+  "45": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.2883333333333336
+  },
+  "50": {
+   "correct": 0.0,
+   "wrong": 0.0,
+   "inverse": 0.0,
+   "spurious": 1.0,
+   "cycle": 0.0,
+   "mixture": 1.0,
+   "mean_iters": 2.506666666666667
+  }
+ },
+ "capacity": {
+  "2": {
+   "letters": "ОЛ",
+   "stable": "ОЛ",
+   "n_stable": 2,
+   "correct_10": 1.0
+  },
+  "3": {
+   "letters": "ОЛЕ",
+   "stable": "Е",
+   "n_stable": 1,
+   "correct_10": 0.10555555555555556
+  },
+  "4": {
+   "letters": "ОЛЕК",
+   "stable": "",
+   "n_stable": 0,
+   "correct_10": 0.0
+  },
+  "5": {
+   "letters": "ОЛЕКС",
+   "stable": "",
+   "n_stable": 0,
+   "correct_10": 0.0
+  },
+  "6": {
+   "letters": "ОЛЕКСА",
+   "stable": "",
+   "n_stable": 0,
+   "correct_10": 0.0
+  },
+  "7": {
+   "letters": "ОЛЕКСАН",
+   "stable": "",
+   "n_stable": 0,
+   "correct_10": 0.0
+  },
+  "8": {
+   "letters": "ОЛЕКСАНД",
+   "stable": "",
+   "n_stable": 0,
+   "correct_10": 0.0
+  },
+  "9": {
+   "letters": "ОЛЕКСАНДР",
+   "stable": "",
+   "n_stable": 0,
+   "correct_10": 0.0
+  }
+ }
+}
